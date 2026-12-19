@@ -1,7 +1,7 @@
-Code=605220400
-Version=5.22.4.0
-Url=https://link-unduhan-apk-baru
+Code=605220300
+Version=5.22.3.0
+Url=https://github.com/maskhanhaxor/popup-update/releases/download/v5.22.3.0/app-com.maskhan.vpn.apk
 Force=false
 Cancel=true
 Title=Update Tersedia
-Message=Versi baru 5.22.4.0 sudah rilis, silakan update.
+Message=Versi baru sudah rilis, silakan update.
