@@ -1,0 +1,12 @@
+Code=605220400
+Version=5.22.4.0
+Url=https://link-unduhan-apk-baru
+Force=false
+Cancel=true
+Title=Update Tersedia
+Message=Versi baru 5.22.4.0 sudah rilis, silakan update.
+
+
+
+
+
