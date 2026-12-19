@@ -1,4 +1,4 @@
-Code=605220400
+Code=605220500
 Version=5.22.3.0
 Url=https://github.com/maskhanhaxor/popup-update/releases/download/v5.22.3.0/app-com.maskhan.vpn.apk
 Force=false
