@@ -1,7 +1,7 @@
-Code=605220300
+Code=605220400
 Version=5.22.3.0
 Url=https://github.com/maskhanhaxor/popup-update/releases/download/v5.22.3.0/app-com.maskhan.vpn.apk
 Force=false
 Cancel=true
-Title=Update Tersedia
-Message=Versi baru sudah rilis, silakan update.
+Title=Update Terbaru Maskhan VPN Bergerbang Lisensi
+Message=Versi terbaru Maskhan VPN bergerbang lisensi sudah rilis. Uninstall Maskhan VPN lama dulu sebelum install versi ini.
